@@ -60,6 +60,12 @@ npm
     $ npm config set prefix "$HOME/.npm-global"
 
 
+codex
+
+    May need to increase openfiles-max and openfiles-cur for the relevant login
+    class in /etc/login.conf.
+
+
 temporary fix for xps 9343
 
     /etc/bsd.re-config
