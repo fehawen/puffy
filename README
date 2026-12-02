@@ -65,6 +65,13 @@ codex
     May need to increase openfiles-max and openfiles-cur for the relevant login
     class in /etc/login.conf.
 
+        openfiles-cur=8192
+        openfiles-max=16384
+
+    Also make sure to increase kern.maxfiles in /etc/sysctl.conf so that the
+    entire kernel table doesn't get consumed.  For the above values, 32768 is
+    probably a reasonable value.
+
 
 temporary fix for xps 9343
 
