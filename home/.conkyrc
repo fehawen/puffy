@@ -3,7 +3,10 @@ conky.config = {
     alignment = 'top_right',
     background = true,
     double_buffer = true,
-    default_color = '#24292e',
+    default_color = '#d93636',
+    color4 = '#426b78',
+    color5 = '#874b4d',
+    color7 = '#d94b36',
     draw_borders = false,
     draw_outline = false,
     draw_shades = false,
@@ -18,9 +21,9 @@ conky.config = {
 }
 
 conky.text = [[
-${time %a %d %b %H:%M}   \
-${if_match "${exec ifconfig iwm0 | grep status | awk '{print $2}'}" == "active"}\
+${color4}${time %a %d %b %H:%M}   \
+${color7}${if_match "${exec ifconfig iwm0 | grep status | awk '{print $2}'}" == "active"}\
 ${exec ifconfig iwm0 | grep ieee80211 | awk '{print $3}'}   ${endif}\
-${memeasyfree}   \
-${exec apm -l}%
+${color5}${memeasyfree}   \
+${color}${exec apm -l}%
 ]];

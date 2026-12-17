@@ -29,12 +29,12 @@ XTerm.VT100.translations: #override \n\
 #ifdef QHD
 Xft.dpi: 192
 Xcursor.size: 48
-XTerm*internalBorder: 60
-URxvt.internalBorder: 60
+XTerm*internalBorder: 40
+URxvt.internalBorder: 40
 #else
 Xcursor.size: 24
-XTerm*internalBorder: 30
-URxvt.internalBorder: 30
+XTerm*internalBorder: 20
+URxvt.internalBorder: 20
 #endif
 
 Xcursor.theme: dmz
@@ -80,22 +80,24 @@ URxvt.url-launcher: /usr/local/bin/firefox-esr
 URxvt.matcher.button: C-1
 URxvt.matcher.rend.0: Uline
 
-*foreground: #24292e
-*background: #ffffff
-*cursorColor: #24292e
-*color0: #f2f2f2
-*color8: #969696
-*color1: #d73a49
-*color9: #d73a49
-*color2: #22863a
-*color10: #22863a
-*color3: #e36209
-*color11: #e36209
-*color4: #032f62
-*color12: #032f62
-*color5: #6f42c1
-*color13: #6f42c1
-*color6: #005cc5
-*color14: #005cc5
-*color7: #24292e
-*color15: #24292e
+*background: #0d0d10
+*foreground: #ff6848
+*cursorColor: #f05a3a
+*highlightColor: #49302f
+
+*color0: #121214
+*color8: #4c4c4f
+*color1: #d93636
+*color9: #ff4848
+*color2: #527f82
+*color10: #83b5b7
+*color3: #b97858
+*color11: #e6a078
+*color4: #426b78
+*color12: #5d8692
+*color5: #874b4d
+*color13: #bb7770
+*color6: #6fa8b2
+*color14: #a0d4dd
+*color7: #d94b36
+*color15: #ff6848

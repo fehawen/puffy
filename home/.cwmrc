@@ -10,14 +10,14 @@ gap 50 25 25 25
 htile 50
 vtile 50
 
-borderwidth 1
+borderwidth 4
 moveamount 30
 
-color activeborder "#24292e"
-color inactiveborder "#969696"
-color urgencyborder "#d73a49"
-color menubg "#ffffff"
-color menufg "#24292e"
+color activeborder "#d94b36"
+color inactiveborder "#d94b36"
+color urgencyborder "#d93636"
+color menubg "#f05a3a"
+color menufg "#0d0d10"
 
 command "firefox" "/usr/local/bin/firefox-esr"
 command "chromium" "/usr/local/bin/ungoogled-chromium"

@@ -27,7 +27,7 @@ fi
 
 xrdb -merge -DQHD="${QHD:-0}" "$HOME/.Xresources"
 
-xsetroot -solid "#babbbd"
+xsetroot -solid "#0d0d10"
 conky -qd -c ~/.conkyrc &
 
 /usr/X11R6/bin/cwm

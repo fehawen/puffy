@@ -23,6 +23,7 @@ alias la="ls -lAh"
 alias al="ls -A1 | less -R"
 alias ll="ls -lAh | less -R"
 alias xci="xclip -selection clipboard -i"
+alias cdx="codex --no-alt-screen"
 
 set -o vi
 
@@ -30,4 +31,4 @@ set -o vi
 [ -f "$HOME"/.ksh.env ] && . "$HOME"/.ksh.env
 
 # shellcheck disable=2025
-PS1="\033[34m\W \033[35;1m\$ \033[0m"
+PS1="\033[36m\W \033[31;1m\$ \033[0m"
