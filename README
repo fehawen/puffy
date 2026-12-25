@@ -54,6 +54,26 @@ snapshots
         $ doas pkg_add -u
 
 
+pf
+
+    Backup default config
+
+        $ doas cp /etc/pf.conf /etc/pf.conf.bak
+
+    Validate own config in place
+
+        $ doas pfctl -nf /etc/pf.conf
+
+    Load own config
+
+        $ doas pfctl -f /etc/pf.conf
+
+    Inspect active rules and states
+
+        $ doas pfctl -sr
+        $ doas pfctl -ss
+
+
 npm
 
     $ mkdir ~/.npm-global

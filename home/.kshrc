@@ -24,6 +24,7 @@ alias al="ls -A1 | less -R"
 alias ll="ls -lAh | less -R"
 alias xci="xclip -selection clipboard -i"
 alias cdx="codex --no-alt-screen"
+alias statfolp="stat -f '%OLp %N'"
 
 set -o vi
 
